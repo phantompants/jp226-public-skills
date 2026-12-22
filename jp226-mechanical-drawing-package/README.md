@@ -42,4 +42,4 @@ Donations are made on the fundraising page for the 2026 Variety 4WD Adventure. W
 
 ## Licence
 
-No licence has been chosen yet.
+MIT. Use, change and share freely.
