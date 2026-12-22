@@ -20,10 +20,18 @@ Plain-instruction skills for everyday use. No scripts, installers or accounts. F
 - [Diagram check](jp226-diagram-check/SKILL.md)
 - [Page design check](jp226-page-design-check/SKILL.md)
 
+## 3D printing
+- [Design brief](jp226-print-design-brief/SKILL.md): get the sizes and needs right before modelling
+- [Before you print](jp226-pre-print-check/SKILL.md)
+- [Can I sell this print?](jp226-model-licence-check/SKILL.md): check the model's licence
+
 ## Media
 - [One fix at a time](jp226-one-fix-media-review/SKILL.md): improve a photo or short video
 - [Title and thumbnail](jp226-video-title-and-thumbnail/SKILL.md)
 - [Before you upload](jp226-pre-upload-check/SKILL.md)
+- [Image prompt brief](jp226-image-prompt-brief/SKILL.md)
+- [Short video storyboard](jp226-video-storyboard/SKILL.md)
+- [Choose the shot](jp226-camera-shot-chooser/SKILL.md): camera angles and shot sizes
 
 ## Small business
 - [Local business health check](jp226-local-business-health-check/SKILL.md)
