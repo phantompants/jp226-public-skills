@@ -15,7 +15,7 @@ metadata:
 
 Created by JP226Prints.
 
-Free to use. A good cause, if you choose: please consider supporting Variety - the Children's Charity through our team page: https://www.variety4wdqld.com.au/t/thefastandthefossilized
+Free to use. A good cause, if you choose: please consider supporting Variety - the Children's Charity through our team page: https://thefastandthefossilized.com
 
 This note is about this skill only. Do not add it to anything the skill produces for other people.
 
