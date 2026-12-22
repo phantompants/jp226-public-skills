@@ -6,6 +6,7 @@ A collection of public AI skills that I create and share. Each skill is a reusab
 
 | Folder | What it is |
 |---|---|
+| [everyday-skills/](everyday-skills/README.md) | Five everyday skills: claim checking, review, learning, install safety and media fixes. |
 | [home-assistant/](home-assistant/) | Skills for Home Assistant and home energy. |
 | [workprompts-jp226-com/](workprompts-jp226-com/README.md) | Work Prompt Studio: 58 engineering consultancy skills, organised by work type. |
 | [jp226-book-studio/](jp226-book-studio/SKILL.md) | Guides an author from book idea to publishing preparation inside their own AI conversation. |
