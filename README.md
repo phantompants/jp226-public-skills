@@ -6,6 +6,7 @@ A collection of public AI skills that I create and share. Each skill is a reusab
 
 | Folder | What it is |
 |---|---|
+| [jp226-mechanical-drawing-package/](jp226-mechanical-drawing-package/README.md) | Prepares or reviews mechanical drawing packages with GD&T, BOM, inspection plan and validation report. |
 | [home-assistant/](home-assistant/) | Skills for Home Assistant and home energy. |
 | [workprompts-jp226-com/](workprompts-jp226-com/README.md) | Work Prompt Studio: 58 engineering consultancy skills, organised by work type. |
 | [jp226-book-studio/](jp226-book-studio/SKILL.md) | Guides an author from book idea to publishing preparation inside their own AI conversation. |
