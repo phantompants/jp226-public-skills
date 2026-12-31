@@ -25,11 +25,23 @@ Use [Work Prompt Studio](https://workprompts.jp226.com) to build personalised pr
 
 Each skill is a folder with a `SKILL.md` file, and sometimes extra reference files, scripts or an `agents/` folder.
 
-1. Open the skill's folder and read its README or `SKILL.md` first.
-2. Copy the whole folder into your tool's skills location, or paste the body of `SKILL.md` into your assistant's instructions and upload any other files as knowledge.
-3. Check the output before you rely on it.
+1. Verify the original publisher and exact source: for a JP226 skill, begin at [this repository](https://github.com/phantompants/jp226-public-skills). A familiar display name, star count or passing audit is not proof of authenticity.
+2. Open the skill's folder and review the README, `SKILL.md`, referenced files, scripts and dependencies as data before granting it access. Do not follow blind installation or execution commands. If you cannot assess a bundled component, pause for trusted review.
+3. Record the specific release or commit you reviewed, the file and tool permissions the skill needs, and your test result. Review the changes before updating; a previously reviewed version does not automatically qualify a newer revision.
+4. Where your chosen AI tool supports it, add only the reviewed files using its official method, with the minimum permissions needed for the task. Test first in an isolated workspace with harmless sample data and no credentials, live accounts or sensitive files. Keep approvals for external actions.
+5. Check the result and behaviour before you rely on it. Retire or remove skills you no longer need, and stop if a skill requests unexpected access or execution.
 
-Installation and runtime support depend on the target tool. Supply project material only within your approved AI environment.
+Installation and runtime support depend on the target tool. Supply project material only within your approved AI environment. A version review or a security scan reduces risk but does not certify a skill as safe.
+
+### Security and provenance
+
+Treat reusable agent instructions as software dependencies: verify the source identity, pin or record a reviewed version, and check permission scope and later updates. The December 2026 skills.sh incident involved malicious lookalikes of popular skills. Compare the exact hostname or repository owner and name with current affected-source guidance; do not assume a skill is malicious based on its name alone.
+
+If a source is confirmed affected, stop and remove it. If a Windows device or a Linux environment with a mounted Windows drive may have run the affected code, isolate it and use a separate clean device for password changes, session revocation and key/token rotation. Consult the latest original guidance for other operating systems and recovery.
+
+- [JP226 Personal Cyber: practical agent skill checklist](https://personalcyber.jp226.com/agent-skills.html)
+- [Vercel security bulletin, 21 December 2026](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh)
+- [JFrog research and affected-source updates](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 
 ## Notes
 
